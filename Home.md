@@ -1,6 +1,4 @@
-## SEA Help Manual
-
-Creating a basic program
+## Creating a basic program
 
 * Create a new file. Name it `hello.sea`.  
 * Add this code to `hello.sea`:  
